@@ -11,7 +11,7 @@ RSpec.shared_context "with application dependencies" do
 
   before do
     settings.with! Etcher.call(
-      Pragmater::Container[:registry].remove_loader(1),
+      Pragmater::Container[:registry].remove_loader(:xdg),
       root_dir: temp_dir
     )
 
